@@ -51,7 +51,7 @@ const Login = () => {
     navigate('/signup');
   }
   return (
-    <div >
+    <div className="logincomponent ">
       <div className="logincontainer" >
         <h2>Hello!</h2>
         

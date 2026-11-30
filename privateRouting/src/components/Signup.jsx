@@ -31,24 +31,27 @@ const Signup = () => {
   }
 
   return (
-    <div>
+    <div className="signupcomponent">
+      <div className="signupcontainer">
+        <h2>Sign up!</h2>
       <form onSubmit={signup}>
         <div>
           <label htmlFor="name">Name:</label>
-          <input id="name" type="text" value={name} onChange={(e)=>setName(e.target.value)}/>
+          <input id="name" type="text" placeholder='Enter Your Name' value={name} onChange={(e)=>setName(e.target.value)}/>
         </div>
         <div>
           <label htmlFor="emai">Email:</label>
-          <input id="email" type="email" value={email} onChange={(e)=>setEmail(e.target.value)}/>
+          <input id="email" type="email" placeholder='Enter Your Email' value={email} onChange={(e)=>setEmail(e.target.value)}/>
         </div>
         <div>
-          <label htmlFor="passwod">password:</label>
-          <input id="password" type="password" value={password} onChange={(e)=>setPassword(e.target.value)}/>
+          <label htmlFor="passwod">Password:</label>
+          <input id="password" type="password" placeholder='Password' value={password} onChange={(e)=>setPassword(e.target.value)}/>
         </div>
         <div>
           <button>Sign up</button>
         </div>
       </form>
+      </div>
     </div>
   )
 }
