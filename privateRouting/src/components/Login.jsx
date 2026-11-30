@@ -54,17 +54,20 @@ const Login = () => {
     <div className="logincomponent ">
       <div className="logincontainer" >
         <h2>Hello!</h2>
+        <p className="subtitle">Sign Up to Get Started</p>
         
       
       
       <form >
         <div className="box2">
-        <div className="box1">
-        <label htmlFor="email">Enter Email:</label>
-        <input id="email" type="email" placeholder='Enter Your Email' value={email} onChange={(e)=> setEmail(e.target.value)}/>
+        <div className="input-box">
+        {/* <label htmlFor="email">Enter Email:</label> */}
+        <span>✉</span>
+        <input id="email" type="email" placeholder=' Email Address' value={email} onChange={(e)=> setEmail(e.target.value)}/>
         </div>
-        <div className="box1">
-          <label htmlFor="password">Enter Password:</label>
+        <div className="input-box">
+          {/* <label htmlFor="password">Enter Password:</label> */}
+          <span>🔒</span>
           <input id="password" type="password" placeholder='Password' value={password} onChange={(e)=> setPassword(e.target.value)}/>
         </div>
         
@@ -75,10 +78,10 @@ const Login = () => {
         
       </form>
       <button onClick={login}>Login</button>
-      <button onClick ={admin}>Admin</button>
+      {/* <button onClick ={admin}>Admin</button> */}
       <button onClick ={signup}>Sign Up</button>
 
-      <p className="box1">Forgot password</p>
+      <p className="forgot-password ">Forgot Password</p>
       </div>
       
       

@@ -40,22 +40,27 @@ const Dashboard = () => {
     movielist()
   },[])
   return (
-    <div>
+    <div className="dashboardcomponent">
       <h1>Dashboard</h1>
       <button onClick={logout}>Logout</button>
-      <div style={{display:"flex",justifyConten:"center", flexWrap:"wrap", gap:"50px", margin:"100px"}}>
+      <div >
+      
+      
+      <div className="dashboardcontainer">
         {show?.map((result)=>(
-          <div  style={{border:"1px solid black",borderRadius:"15px",padding:"10px", width:"500px", }}
+          <div  className="moviecard"
+          // style={{border:"1px solid black",borderRadius:"15px",padding:"10px", width:"500px", }}
           key={result?.id}>
             <img src={result?.poster_path} style={{width:"100%", marginLeft:"auto", marginRight:"auto", height:"500px"}}/>
             <h3 style={{color:"Blue"}}>Movie Name:{result?.original_title}</h3>
-            <h4>release_date:{result?.release_date}</h4>
-            <h3>language:{result?.original_language}</h3>
+            {/* <h4>release_date:{result?.release_date}</h4>
+            <h3>language:{result?.original_language}</h3> */}
             <p>overview:{result?.overview}</p>
-            <div onClick={() => castData(result)} >CastDetails{result?.movie_id}</div>
+            <button onClick={() => castData(result)} >CastDetails</button>
             
           </div>
         ))}
+      </div>
       </div>
     </div>
     

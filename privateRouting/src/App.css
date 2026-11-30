@@ -11,28 +11,29 @@ body, #root{
     
 }
 .logincomponent {
-    background-color: rgb(74, 74, 223);
     width: 100%;
     min-height: 100vh;
+    background-color: #0876e5;
+
     display: flex;
     justify-content: center;
-    align-items: center ;
+    align-items: center;
+
+    position: relative;
+    overflow: hidden;
 }
 .logincontainer{
-    border:1px solid rgb(128, 122, 122);
-    width:500px;
-    min-height: 100px;
-    padding:20px ;
-    
-    background-color: rgb(244, 242, 242);
-    display:flex;
-    flex-direction: column;
-    justify-items: center;
-    gap:20px;
+    width: 355px;
+    background-color: white;
+
+    padding: 28px 31px;
+    border-radius: 13px;
+
+    z-index: 1;
    
 
 }
-.logincontainer label{
+/* .logincontainer label{
  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
  font-size:large;
  color:rgb(7, 7, 8);
@@ -40,43 +41,81 @@ body, #root{
  background-color: rgb(244, 242, 242);
 
 
+} */
+.subtitle {
+    font-size: 17px;
+    margin-bottom: 23px;
+    color: #333;
 }
-.logincontainer input{
-    background-color: aliceblue;
-    width: 460px;
-    border-radius: 15px;
-    padding:7px;
-    border:1px solid rgb(128, 122, 122);
+.input-box span {
+    color: #aaa;
+    font-size: 19px;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 13px;
 }
 .logincontainer button{
-    background-color: rgb(74, 74, 223);
+    /* background-color: rgb(74, 74, 223);
     padding:5px;
     font-size: large;
     color:aliceblue;
     border-radius: 15px;
     border:1px solid rgb(128, 122, 122);
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; */
+    
+    width: 100%;
+    height: 51px;
+
+    border: none;
+    border-radius: 30px;
+
+    background-color: #0876e5;
+    color: white;
+
+    font-size: 14px;
+    cursor: pointer;
+
+    margin-top: 3px;
+    margin-bottom: 22px;
+
+}
+.forgot-password {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
 }
 
 .logincontainer h2{
     color:rgb(6, 7, 7);
     
-    background-color: rgb(244, 242, 242);
+    background-color: white;
     
     
 
 }
 
-.box1{
-    background-color: rgb(244, 242, 242);
+.input-box {
+    width: 100%;
+    height: 59px;
+
+    border: 1px solid #ccc;
+    border-radius: 35px;
+
     display: flex;
-    flex-direction: column;
-    gap: 8px;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    align-items: center;
 
+    padding: 0 25px;
+    margin-bottom: 20px;
+    gap: 12px;
 }
+
+
 .box2{
-    background-color: rgb(244, 242, 242);
+    background-color:white;
     display: flex;
     flex-direction: column;
     gap: 8px;
@@ -130,6 +169,54 @@ body, #root{
     display:flex;
     flex-direction: column;
     gap: 15px;
+
+}
+.dashboardcomponent{
+    background: linear-gradient(to right, #c11560,#3d1763);
+    width: 100%;
+    min-height: 100vh;
+    
+
+}
+.dashboardcontainer{
+    display:flex;
+    flex-direction: row;
+    justify-content:center;
+    align-items: flex-start;
+    flex-wrap:wrap;
+    gap:20px;
+    
+    
+
+}
+.moviecard{
+    border: 1px solid black;
+    width:350px;
+    min-height: 800px;
+    display:flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: flex-start;
+    flex-wrap:wrap;
+    gap:20px;
+    background:#9f2254
+
+
+    
+
+}
+.moviecard button{
+    background: linear-gradient(to right, #c11560,#3d1763);
+    width:200px;
+    padding:5px;
+    margin-left: 70px;
+    margin-top: 20px ;
+    
+    font-size: large;
+    color:aliceblue;
+    border-radius: 15px;
+    border:1px solid rgb(128, 122, 122);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 
 }
 
