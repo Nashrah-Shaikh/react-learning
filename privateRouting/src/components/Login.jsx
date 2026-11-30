@@ -62,12 +62,12 @@ const Login = () => {
         <div className="box2">
         <div className="input-box">
         {/* <label htmlFor="email">Enter Email:</label> */}
-        <span>✉</span>
+        <span><img src="mail.svg"/></span>
         <input id="email" type="email" placeholder=' Email Address' value={email} onChange={(e)=> setEmail(e.target.value)}/>
         </div>
         <div className="input-box">
           {/* <label htmlFor="password">Enter Password:</label> */}
-          <span>🔒</span>
+          <span><img src="lock.svg"></img></span>
           <input id="password" type="password" placeholder='Password' value={password} onChange={(e)=> setPassword(e.target.value)}/>
         </div>
         
