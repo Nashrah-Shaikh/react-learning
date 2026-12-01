@@ -2,7 +2,7 @@ import React, { useContext, useEffect, useState } from 'react'
 import { Authcontext } from '../context/Context';
 import { useNavigate } from 'react-router';
 import {CastDetails} from '../context/MovieContext'
-import { Link } from "react-router"
+
 import axios from 'axios'
 
 const Dashboard = () => {
@@ -41,18 +41,36 @@ const Dashboard = () => {
   },[])
   return (
     <div className="dashboardcomponent">
-      <h1>Dashboard</h1>
-      <button onClick={logout}>Logout</button>
-      <div >
+      <div className="dashboardheader">
+
+        <h1>Dashboard</h1>
+
+        <button className="logoutbtn" onClick={logout}>
+            Logout
+        </button>
+
+    </div>
+    <div className="searchpanel">
+
+        <input
+            type="text"
+            placeholder="Search your favourite movies..."
+        />
+
+        <button className="searchbtn">
+            Search
+        </button>
+
+    </div>
       
       
       <div className="dashboardcontainer">
         {show?.map((result)=>(
           <div  className="moviecard"
-          // style={{border:"1px solid black",borderRadius:"15px",padding:"10px", width:"500px", }}
+         
           key={result?.id}>
-            <img src={result?.poster_path} style={{width:"100%", marginLeft:"auto", marginRight:"auto", height:"500px"}}/>
-            <h3 style={{color:"Blue"}}>Movie Name:{result?.original_title}</h3>
+            <img src={result?.poster_path} />
+            <h3 style={{color:"red"}}>Movie Name:{result?.original_title}</h3>
             {/* <h4>release_date:{result?.release_date}</h4>
             <h3>language:{result?.original_language}</h3> */}
             <p>overview:{result?.overview}</p>
@@ -62,7 +80,7 @@ const Dashboard = () => {
         ))}
       </div>
       </div>
-    </div>
+    
     
   )
 }
