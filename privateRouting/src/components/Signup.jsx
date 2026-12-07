@@ -1,6 +1,7 @@
 import {useContext, useState} from 'react'
 import { useNavigate } from 'react-router'
 import {Authcontext} from "../context/Context"
+import { ToastContainer, toast } from "react-toastify";
 import axios from "axios"
 
 const Signup = () => {
@@ -20,9 +21,11 @@ const Signup = () => {
     try {
       const info = await axios.post("https://todo-node-znuo.onrender.com/api/auth/signup",payload)
       console.log ("signup",info)
-      alert("Sign up successful! Please login to continue.")
+      // alert("Please verify your email before logging in. A new verification email has been sent.")
+      // toast("Please verify your email before logging in. A new verification email has been sent.")
     } catch (error) {
       console.log("sign up error", error)
+      toast("Please verify your email before logging in. A new verification email has been sent.")
       
     }
     setAuthUsers(false)
@@ -54,6 +57,7 @@ const Signup = () => {
         </div>
       </form>
       </div>
+      <ToastContainer />
     </div>
   )
 }

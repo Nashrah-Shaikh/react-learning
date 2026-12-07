@@ -10,6 +10,7 @@ import Aiprompt from "./components/Aiprompt";
 import Moviedetails from "./components/Moviedetails";
 import Signup from "./components/Signup";
 import "./App.css";
+import Emailverify from "./components/Emailverify";
 
 const App = () => {
   return (
@@ -20,6 +21,7 @@ const App = () => {
       <Route path="/moviedetails/:id" element={<PrivateRoute><Moviedetails /></PrivateRoute>} />
       <Route path="/admin" element={<AdminRoute><Admin /></AdminRoute>} />
       <Route path="/aiprompt" element={<PrivateRoute><Aiprompt/></PrivateRoute>}/>
+      <Route path="/api/auth/verify-email/:token" element={<PublicRoute><Emailverify/></PublicRoute>}/>
     </Routes>
   );
 };

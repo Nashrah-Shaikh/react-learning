@@ -106,17 +106,24 @@ const Dashboard = () => {
 
   // Fetch movies from API
   const movielist = async () => {
-    try {
-      const { data } = await axios.get(
-        "https://jsonfakery.com/movies/simple-paginate"
-      );
+  try {
+    const token = localStorage.getItem("token");
 
-      setShow(data.data);
+    const { data } = await axios.get(
+      "https://todo-node-znuo.onrender.com/api/movies",
+      {
+        headers: {
+          Authorization: `Bearer ${token}`
+        }
+      }
+    );
 
-    } catch (error) {
-      console.log("err", error);
-    }
-  };
+    setShow(data.data);
+
+  } catch (error) {
+    console.log("err", error.response?.data || error.message);
+  }
+};
 
   // Logout function
   const logout = () => {
