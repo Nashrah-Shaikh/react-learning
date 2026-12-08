@@ -50,7 +50,7 @@ const Moviedetails = () => {
     <div className="cast-page">
 
       {/* NAVIGATION BAR */}
-      <nav className="cast-navbar">
+      {/* <nav className="cast-navbar">
 
         
 
@@ -67,7 +67,7 @@ const Moviedetails = () => {
           <span>♙</span>
         </div>
 
-      </nav>
+      </nav> */}
 
 
       {/* FEATURED CAST SECTION */}

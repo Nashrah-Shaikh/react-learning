@@ -1164,3 +1164,314 @@ html {
 
 }
 
+/* MAIN PAGE */
+
+.todo-page {
+    width: 100%;
+    min-height: 100vh;
+    background: #0f172a;
+    padding: 50px 20px;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.todo-container {
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+/* HEADING */
+
+.todo-heading {
+    text-align: center;
+    font-size: 35px;
+    color: #60a5fa;
+    margin-bottom: 35px;
+}
+
+
+/* FORM */
+
+.todo-form {
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+    color: #cbd5e1;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 45px;
+    padding: 10px 13px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    background: #0f172a;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 5px rgba(59, 130, 246, 0.4);
+}
+
+.form-group input::placeholder {
+    color: #94a3b8;
+}
+
+
+/* PRIORITY AND DATE ROW */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* BUTTONS */
+
+.submit-btn,
+.update-btn {
+    width: 100%;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn {
+    background: #2563eb;
+}
+
+.submit-btn:hover {
+    background: #1d4ed8;
+}
+
+.update-btn {
+    background: #d97706;
+}
+
+.update-btn:hover {
+    background: #b45309;
+}
+
+
+/* TODO DETAILS */
+
+.todo-details {
+    margin-top: 45px;
+    padding: 25px;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+}
+
+.todo-details h2 {
+    font-size: 23px;
+    color: #60a5fa;
+    margin-bottom: 20px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.detail-box {
+    padding: 18px;
+    background: #0f172a;
+    border-radius: 8px;
+    min-width: 0;
+}
+
+.detail-box span {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.detail-box h3 {
+    margin-top: 8px;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+
+/* TODO LIST */
+
+.todo-list {
+    margin-top: 45px;
+}
+
+.todo-list h2 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+
+/* TABLE */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+.todo-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.todo-table thead {
+    background: #334155;
+}
+
+.todo-table th {
+    padding: 17px 15px;
+    color: #e2e8f0;
+    font-size: 14px;
+}
+
+.todo-table td {
+    padding: 16px 15px;
+    border-top: 1px solid #334155;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.todo-table tbody tr {
+    transition: 0.3s;
+}
+
+.todo-table tbody tr:hover {
+    background: #334155;
+}
+
+
+/* PRIORITY BADGES */
+
+.priority-badge {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.priority-badge.high {
+    background: #7f1d1d;
+    color: #fca5a5;
+}
+
+.priority-badge.medium {
+    background: #78350f;
+    color: #fcd34d;
+}
+
+.priority-badge.low {
+    background: #14532d;
+    color: #86efac;
+}
+
+
+/* ACTION BUTTONS */
+
+.action-buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 9px 13px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #f59e0b;
+    color: black;
+}
+
+.edit-btn:hover {
+    background: #d97706;
+}
+
+.delete-btn {
+    background: #dc2626;
+    color: white;
+}
+
+.delete-btn:hover {
+    background: #b91c1c;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    .todo-page {
+        padding: 25px 12px;
+    }
+
+    .todo-heading {
+        font-size: 27px;
+    }
+
+    .todo-form {
+        padding: 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .todo-details {
+        padding: 18px;
+    }
+
+    .todo-list h2 {
+        font-size: 22px;
+    }
+
+}
+

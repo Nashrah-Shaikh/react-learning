@@ -11,12 +11,15 @@ import Moviedetails from "./components/Moviedetails";
 import Signup from "./components/Signup";
 import "./App.css";
 import Emailverify from "./components/Emailverify";
+import Todolist from "./components/Todolist";
 
 const App = () => {
   return (
     <Routes>
       <Route path="/" element={<PublicRoute><Login /></PublicRoute>} />
       <Route path="/signup" element={<PublicRoute><Signup /></PublicRoute>} />
+      <Route path="/todolist" element={<PrivateRoute><Todolist /></PrivateRoute>} />
+      
       <Route path="/dashboard" element={<PrivateRoute><Dashboard /></PrivateRoute>} />
       <Route path="/moviedetails/:id" element={<PrivateRoute><Moviedetails /></PrivateRoute>} />
       <Route path="/admin" element={<AdminRoute><Admin /></AdminRoute>} />

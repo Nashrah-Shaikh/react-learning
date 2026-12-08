@@ -90,7 +90,7 @@
 
 import React, { useContext, useEffect, useState } from 'react';
 import { Authcontext } from '../context/Context';
-import { useNavigate } from 'react-router';
+import { NavLink, useNavigate } from 'react-router';
 import { CastDetails } from '../context/MovieContext';
 import axios from 'axios';
 
@@ -179,12 +179,12 @@ const Dashboard = () => {
 
         {/* NAVIGATION BAR */}
 
-        <nav className="navbar">
+        {/* <nav className="navbar">
 
           <div className="nav-links">
             <a href="#">DASHBOARD</a>
             <a href="#">MOVIES</a>
-            <a href="#">SERIES</a>
+            <a ><NavLink to="/todolist">Todolist</NavLink> </a>
             <a href="#">KIDS</a>
           </div>
 
@@ -207,7 +207,7 @@ const Dashboard = () => {
 
           </div>
 
-        </nav>
+        </nav> */}
 
 
         {/* FEATURED MOVIE SECTION */}
