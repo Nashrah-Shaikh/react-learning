@@ -1,22 +1,36 @@
 import React from 'react'
-import {Routes, Route} from 'react-router'
-import PublicRoute from './Routing/PublicRouting'
-import PrivateRoute from './Routing/PrivateRouting'
-import Dashboard from "./components/Dashboard";
-import Login from "./components/Login";
-import Signup from "./components/Signup";
-import Todolist from "./components/Todolist";
+import {Routes, Route, Navigate} from "react-router-dom"
+import Login from './components/Login'
+import Signup from './components/Signup'
+import Dashboard from './components/Dashboard'
+import PrivateRoute from './Routing/PrivateRoute'
+import Castdetails from './components/Castdetails'
+import Todolist from './components/Todolist'
+import "./App.css";
+import PublicRoute from './Routing/PublicRoute'
+
 
 const App = () => {
   return (
     <div>
-      <Routes>
-        <Route path="/" element={<PublicRoute><Login/></PublicRoute>} />
-        <Route path="/signup" element={<PublicRoute><Signup/></PublicRoute>}/>
-        <Route path="/dashboard" element={<PrivateRoute><Dashboard/></PrivateRoute>}/>
-        <Route path="/todolist" element={<PrivateRoute><Todolist/></PrivateRoute>}/>
-      </Routes>
-      
+        <Routes>
+          <Route element={<PublicRoute/>}>
+            <Route path="/" element={<Login/>}/>
+            <Route path="/signup" element={<Signup/>}/>
+
+          </Route>
+          
+        <Route element={<PrivateRoute/>}>
+            <Route path="/dashboard" element={<Dashboard/>}/>
+            <Route path="/castdetails" element={<Castdetails/>}/>
+            <Route path="/todolist" element={<Todolist/>}/>
+            </Route>
+            
+            
+          
+
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
     </div>
   )
 }
