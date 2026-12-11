@@ -3,6 +3,7 @@ import { useState, useContext, useEffect } from 'react'
 import axios from 'axios'
 import { useNavigate } from 'react-router-dom'
 import { AuthContext } from '../Context/Authcontext'
+import Axiosconfig from './api/Axiosconfig'
 
 
 const Dashboard = () => {
@@ -12,13 +13,8 @@ const Dashboard = () => {
 
   const moviedata = async ()=>{
     try {
-      const {data} = await axios.get("https://todo-node-znuo.onrender.com/api/movies",
-        {
-          headers:{
-            Authorization: `Bearer ${token}`
-          }
-        }
-      )
+      const {data} = await Axiosconfig.get("/movies")
+        
       setMovie(data.data)
       console.log(data)
     } catch (error) {

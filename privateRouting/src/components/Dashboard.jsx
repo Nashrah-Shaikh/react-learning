@@ -93,6 +93,7 @@ import { Authcontext } from '../context/Context';
 import { NavLink, useNavigate } from 'react-router';
 import { CastDetails } from '../context/MovieContext';
 import axios from 'axios';
+import Api from '../axiosconfig/Api';
 
 const Dashboard = () => {
 
@@ -109,15 +110,7 @@ const Dashboard = () => {
   try {
     const token = localStorage.getItem("token");
 
-    const { data } = await axios.get(
-      "https://todo-node-znuo.onrender.com/api/movies",
-      {
-        headers: {
-          Authorization: `Bearer ${token}`
-        }
-      }
-    );
-
+    const { data } = await Api.get("/movies")
     setShow(data.data);
 
   } catch (error) {
